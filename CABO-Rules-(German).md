@@ -103,6 +103,10 @@ Einige Spielerunden spielen mit selbst erfundenen Hausregeln, die wir euch nicht
 
 Habt ihr eigene Cabo-Hausregeln? Dann schickt sie uns und lasst uns wissen, was ihr an euren Hausregeln besonders mögt: info@smiling-monster.de
 
-Swap-Aktion: Wenn die Swap-Aktion genutzt wird, darf man auch Karten von zwei anderen Spieler tauschen.
+### Swap-Aktion
 
-Spiel mit mehr als 4 Karten: Diese Variante ist insbesondere geeignet für das Spiel zu Zweit. Ihr könnt zum Beispiel mit 6 Karten in der Auslage spielen und zu Spielbeginn 3 davon anschauen.
+Wenn die Swap-Aktion genutzt wird, darf man auch Karten von zwei anderen Spieler tauschen.
+
+### Spiel mit mehr als 4 Karten
+
+Diese Variante ist insbesondere geeignet für das Spiel zu Zweit. Ihr könnt zum Beispiel mit 6 Karten in der Auslage spielen und zu Spielbeginn 3 davon anschauen.
