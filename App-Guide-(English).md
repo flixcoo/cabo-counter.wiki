@@ -11,10 +11,10 @@ The app contains two game modes with which you can start a game.
 ### Mode "100 points" / "X points"
 
 This mode follows the standard Cabo rules. As soon as a player has exceeded 100 points, a round is over. If a player reaches exactly 100 points, 50 points will be deducted.
-The 100 points can be changed in the settings to play with a custom point limit. If x points are set, the 50 points will be deducted if a player reaches exactly x points. The game will end if one player reaches more than x points.
+The 100 points can be changed in the settings to play with a custom point limit. If x points are set, x/2 points will be deducted if a player reaches exactly x points. The game will end if one player reaches more than x points.
 
 > [!TIP]
-> *Example*: If you have set a point limit of 250 points, each player will always have 50 points deducted if he or she reaches exactly 250 points. The game will end if a player reaches a score of 251 or more.
+> *Example*: If you have set a point limit of 250 points, each player will always have 125 points deducted if he or she reaches exactly 250 points. The game will end if a player reaches a score of 251 or more.
 
 ### "Unlimited" mode
 
