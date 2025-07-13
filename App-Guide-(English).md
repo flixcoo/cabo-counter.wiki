@@ -57,7 +57,7 @@ To start the game, select the first round. The "Results" view opens. Now you can
 
 After you have finished the round, select who said Cabo and enter the card total that each person still had in their hand at the end.
 
-> [IMPORTANT]
+> [!IMPORTANT]
 > Please always enter the card total you have in your hand at the end. The app will then automatically calculate who gets how many points.
 
 If one of you has reached Kamikaze, you can simply select the checkbox on the side of the respective person and do not have to enter any more points.
