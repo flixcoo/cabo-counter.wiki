@@ -2,7 +2,7 @@
 
 ### Zweck der App
 
-Der Zweck der App ist das Tracken und automatische berechnen der Punkte
+Der Zweck der App ist das Tracken und automatische berechnen der Punkte im Kartesnspiel "Cabo"
 
 ### Spielmodi
 
@@ -11,10 +11,10 @@ Die App enthält zwei Spielmodi mit welchen du ein Spiel starten kannst.
 ### Modus "100 Punkte" / "X Punkte"
 
 Dieser Modus folgt den Standard Cabo-Regeln. Sobald ein Spieler die 100 Punkte überschritten hat, ist eine Runde beendet. Sollte ein Spieler genau 100 Punkte erreichen, werden Ihm 50 Punkte abgezogen.
-Die 100 Punkte können in den Einstellungen geändert werden um mit einem Benutzerdefinierten Punktelimit zu Spielen. Wenn X Punkte eingestellt sind, bekommt ihr bei X - 1 Punkten die 50 Punkte abgezogen.
+Die 100 Punkte können in den Einstellungen geändert werden um mit einem Benutzerdefinierten Punktelimit zu Spielen. Wenn X Punkte eingestellt sind, bekommt ihr bei X Punkten die 50 Punkte abgezogen. Sollte eine:r von euch über X Punkte erreichen, ist das Spiel vorbei
 
 > [!TIP]
-> *Beispiel*: Wenn Ihr als Punktelimit 250 Punkte eingestellt habt, bekommt jede:r Spieler:in immer 50 Punkte abgezogen, wenn er oder sie genau 250 Punkte erreicht.
+> *Beispiel*: Wenn Ihr als Punktelimit 250 Punkte eingestellt habt, bekommt jede:r Spieler:in immer 50 Punkte abgezogen, wenn er oder sie genau 250 Punkte erreicht. Sollte eine Person 251 Punkte oder mehr erreichen, ist das Spiel vorbei.
 
 ### Modus "Unbegrenzt"
 
@@ -24,7 +24,7 @@ In diesem Modus habt ihr kein Limit und könnt Spielen, solange Ihr wollt. Manue
 
 Um ein Spiel zu erstellen, gehe ins Hauptmenü und wähle entweder das "+"-Icon oben rechts oder, falls du bisher noch kein Spiel erstellt hast, kannst du auch auf das "+"-Icon in der Mitte des Bildschirms drücken
 
-Du kommst in die "Neues Spiel"-Ansicht. In dieser kannst du deinem Spiel einen Namen geben (mindestens ein Zeichen), kannst einen Modus auswählen (siehe #Spielmodi) und kannst Spieler dem Spiel hinzufügen (minimal zwei, maximal fünf). Um das Spiel final zu erstellen, wähle den "Spiel erstellen"-Button am unteren Rand.
+Du kommst in die "Neues Spiel"-Ansicht. In dieser kannst du deinem Spiel einen Namen geben (mindestens ein Zeichen), kannst einen Modus auswählen (siehe #Spielmodi) und kannst Spieler dem Spiel hinzufügen (minimal zwei, maximal fünf). Jeder Name muss aus mindestens einem Zeichen bestehen. Um das Spiel final zu erstellen, wähle den "Spiel erstellen"-Button am unteren Rand.
 
 ## Ein Spiel spielen
 
@@ -66,13 +66,7 @@ Sollte einer von euch Kamikaze erreicht haben, kannst du einfach die Checkbox an
 
 ## Ende eines Spiels
 
-### Modus "100 Punkte"
-
-Sobald ein Spieler mehr als 100 Punkte (oder dein selbst eingestelltes Punktelimit) hat, wird das Spiel automatisch beendet. Du kannst dann keine neue Runde mehr öffnen, nur noch bestehende überschreiben. Im Hauptmenü wird unter dem Spieltitel dann auch der/die Gewinner:in angezeigt.
-
-### Modus "Unbegrenzt"
-
-Standardmäßig endet ein Spiel im Modus "Unbegrenzt" nicht. Du kannst es aber manuell schließen, in dem du den Button "Spiel beenden" im Abschnitt "Spiel" wählst. Genau wie im Modus mit Punktelimit können dann keine neuen Runden mehr erstellt, nur noch bestehende überschrieben  werden. Im Hauptmenü wird unter dem Spieltitel dann auch der/die Gewinner:in angezeigt.
+Je nach Modus endet das Spiel auf unterschiedliche Weise (siehe Spielmodi). Sobald das Spiel beendet ist, wird keine neue Runde mehr erstellt. Bestehende Runden können weiterhin aufgerufen und die dort eingetragenen Punkte überschrieben werden. Im Hauptmenü wird der/die Gewinner:in zu dem jeweiligen Spiel angezeigt.
 
 ## Einstellungen
 
