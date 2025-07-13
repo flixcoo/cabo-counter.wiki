@@ -11,10 +11,10 @@ Die App enthält zwei Spielmodi mit welchen du ein Spiel starten kannst.
 ### Modus "100 Punkte" / "X Punkte"
 
 Dieser Modus folgt den Standard Cabo-Regeln. Sobald ein Spieler die 100 Punkte überschritten hat, ist eine Runde beendet. Sollte ein Spieler genau 100 Punkte erreichen, werden Ihm 50 Punkte abgezogen.
-Die 100 Punkte können in den Einstellungen geändert werden um mit einem Benutzerdefinierten Punktelimit zu Spielen. Wenn X Punkte eingestellt sind, bekommt ihr bei X Punkten die 50 Punkte abgezogen. Sollte eine:r von euch über X Punkte erreichen, ist das Spiel vorbei
+Die 100 Punkte können in den Einstellungen geändert werden um mit einem Benutzerdefinierten Punktelimit zu Spielen. Wenn x Punkte eingestellt sind, bekommt ihr bei x Punkten x/2 Punkte abgezogen. Sollte eine:r von euch über x Punkte erreichen, ist das Spiel vorbei
 
 > [!TIP]
-> *Beispiel*: Wenn Ihr als Punktelimit 250 Punkte eingestellt habt, bekommt jede:r Spieler:in immer 50 Punkte abgezogen, wenn er oder sie genau 250 Punkte erreicht. Sollte eine Person 251 Punkte oder mehr erreichen, ist das Spiel vorbei.
+> *Beispiel*: Wenn Ihr als Punktelimit 250 Punkte eingestellt habt, bekommt jede:r Spieler:in immer 125 Punkte abgezogen, wenn er oder sie genau 250 Punkte erreicht. Sollte eine Person 251 Punkte oder mehr erreichen, ist das Spiel vorbei.
 
 ### Modus "Unbegrenzt"
 
