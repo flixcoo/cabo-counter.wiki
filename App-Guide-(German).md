@@ -11,10 +11,10 @@ Die App enthält zwei Spielmodi mit welchen du ein Spiel starten kannst.
 ### Modus "100 Punkte" / "X Punkte"
 
 Dieser Modus folgt den Standard Cabo-Regeln. Sobald ein Spieler die 100 Punkte überschritten hat, ist eine Runde beendet. Sollte ein Spieler genau 100 Punkte erreichen, werden Ihm 50 Punkte abgezogen.
-Die 100 Punkte können in den Einstellungen geändert werden um mit einem Benutzerdefinierten Punktelimit zu Spielen. Wenn x Punkte eingestellt sind, bekommt ihr bei x Punkten x/2 Punkte abgezogen. Sollte eine:r von euch über x Punkte erreichen, ist das Spiel vorbei
+Die 100 Punkte können in den Einstellungen geändert werden um mit einem Benutzerdefinierten Punktelimit zu Spielen. Wenn x Punkte als Punktelimit eingestellt sind, bekommt jede:r Spieler:in, welche x Punkte erreicht $\frac{x}{2}$ Punkte abgezogen. Sollte eine:r von euch über x Punkte erreichen, ist das Spiel vorbei
 
 > [!TIP]
-> *Beispiel*: Wenn Ihr als Punktelimit 250 Punkte eingestellt habt, bekommt jede:r Spieler:in immer 125 Punkte abgezogen, wenn er oder sie genau 250 Punkte erreicht. Sollte eine Person 251 Punkte oder mehr erreichen, ist das Spiel vorbei.
+> **Beispiel**: Wenn Ihr als Punktelimit 250 Punkte eingestellt habt, bekommt jede:r Spieler:in immer 125 Punkte abgezogen, wenn er oder sie genau 250 Punkte erreicht. Sollte eine Person 251 Punkte oder mehr erreichen, ist das Spiel vorbei.
 
 ### Modus "Unbegrenzt"
 
@@ -42,10 +42,17 @@ Hier werden alle Spieler:innen mit ihrer aktuellen Platzierung und ihren Punkten
 Hier findest du alle bisher gespielten Runden und die nächste offene Runde. Direkt nach der Erstellung des Spiels ist hier nur die erste Runde zu sehen.
 Bisher gespielte Runden werden durch ein grüne Checkbox (✅) gekennzeichnet, noch nicht gespielte Runden durch eine Sanduhr (⏳)
 
-### Bereich "Spiel
+### Bereich "Statistiken"
+
+Hier kannst du Statistiken und Übersichten zum Spiel einsehen
+
+- Unter "Spielverlauf" kannst du einen Graphen einsehen, welcher den Spielverlauf mit den erhaltenen Punkten aller Spieler darstellt.
+- Unter "Punktetabelle" kannst eine detaillierte Tabelle mit allen Runden und den verlorenen bzw. erhaltenen Punkte einsehen.
+
+### Bereich "Spiel"
 
 Hier findest du generell Optionen zum Spiel.
-- Unter "Spielverlauf" kannst du einen Graphen einsehen, welcher den Spielverlauf mit den erhaltenen Punkten aller Spieler darstellt.
+
 - Der Button "Spiel löschen" löscht das aktuelle Spiel unwideruflich
 - Der Button "Neues Spiel mit gleichen Einstellungen" öffnet die "Neues Spiel"-Ansicht und übernimmt Spielname, Modus, und Spielernamen aus dem aktuellen Spiel.
 - Der Button "Spiel exportieren" lässt dich das aktuelle Spiel exportieren. Dieses kann in den Einstellungen unter "Spieldaten importieren" auf einem anderen Gerät importiert werden um Spieldaten zwischen geräten hin und her zu schieben (siehe #Spieldatem im- und exportieren)
