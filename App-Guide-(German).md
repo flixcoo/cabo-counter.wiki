@@ -56,7 +56,7 @@ Hier findest du generell Optionen zum Spiel.
 - Der Button "Spiel löschen" löscht das aktuelle Spiel unwideruflich
 - Der Button "Neues Spiel mit gleichen Einstellungen" öffnet die "Neues Spiel"-Ansicht und übernimmt Spielname, Modus, und Spielernamen aus dem aktuellen Spiel.
 - Der Button "Spiel exportieren" lässt dich das aktuelle Spiel exportieren. Dieses kann in den Einstellungen unter "Spieldaten importieren" auf einem anderen Gerät importiert werden um Spieldaten zwischen geräten hin und her zu schieben (siehe #Spieldatem im- und exportieren)
-- Der Button "Spiel beenden" (Nur bei Spielen im Modus "Unbegrenzt) lässt dich ein Spiel als beendet markieren (siehe # Ende eines Spiels). 
+- Der Button "Spiel beenden" (Nur bei Spielen im Modus "Unbegrenzt) lässt dich ein Spiel als beendet markieren (siehe Kapitel [Ende eines Spiels](#Ende-eines-Spiels)). 
 
 ## Eine Runde spielen
 
@@ -67,7 +67,7 @@ Nachdem Ihr fertig seid mit der Rund, wählst du aus, wer Cabo gesagt hat und tr
 > [!IMPORTANT]
 > Tragt bitte immer ein, welche Kartensumme Ihr am Ende auf der Hand habt. Die App errechnet dann automatisch aus, wer wie viele Punkte bekommt.
 
-Sollte einer von euch Kamikaze erreicht haben, kannst du einfach die Checkbox an der Seite bei der jeweiligen Person auswählen und musst keine weiteren Punkte eintragen.
+Sollte einer von euch Kamikaze erreicht haben, kannst du einfach auf den "Kamikaze" Button drücken und den entsprechende Person auswählen, die Kamikaze hat. 
 
 Über den Button "Fertig" kommst du wieder zurück in die Übersicht, der Button "Nächste Runde" öffnet die nächste Runde.
 
