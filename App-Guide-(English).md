@@ -67,7 +67,7 @@ After you have finished the round, select who said Cabo and enter the card total
 > [!IMPORTANT]
 > Please always enter the card total you have in your hand at the end. The app will then automatically calculate who gets how many points.
 
-If one of you has reached Kamikaze, you can simply select the checkbox on the side of the respective person and do not have to enter any more points.
+If one of you has reached Kamikaze, you can simply press the “Kamikaze” button and select the person who has Kamikaze.
 
 The "Done" button takes you back to the overview and the "Next round" button opens the next round.
 
